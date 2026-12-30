@@ -1,0 +1,8 @@
+logs/
+crash-reports/
+cache/
+libraries/
+versions/
+debug/
+*.log
+session.lock
